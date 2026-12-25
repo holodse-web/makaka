@@ -3,8 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=resizes-content">
-<meta name="theme-color" media="(prefers-color-scheme: light)" content="#6dd7ee">
-<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#24594b">
+<meta name="theme-color" id="chromeTint" content="#814b0c">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="description" content="Погладь пушистого орангутана, угости его бананом и научи кувыркаться.">
@@ -24,7 +23,7 @@
 <link rel="icon" type="image/png" href="./pet-192.png">
 <link rel="manifest" href="./manifest.webmanifest">
 <title>Макака · Плюшевый орангутан</title>
-<link rel="stylesheet" href="style.css?v=51">
+<link rel="stylesheet" href="style.css?v=52">
 </head>
 <body>
 <svg aria-hidden="true" width="0" height="0" style="position:absolute"><defs>
@@ -35,7 +34,7 @@
 </defs></svg>
 <main id="app" class="pending" aria-label="Игра с орангутаном">
 <img id="forest" src="loft.png" alt="" draggable="false">
-<div id="plants"></div><div id="twilight"></div>
+<div id="plants"></div><div id="twilight"></div><div id="blend" aria-hidden="true"></div>
 <div id="motes" aria-hidden="true"></div>
 <canvas id="pet" aria-label="Игрушка. Тяни за руку или ногу, поднимай за живот. Проведи по фону, чтобы повернуть."></canvas>
 <div id="load" role="status">Распушаю шёрстку…</div>
@@ -98,5 +97,7 @@
 </div>
 </section></div>
 </main>
-<script src="game.js?v=51"></script>
+<div aria-hidden="true" class="rim rimTop"></div>
+<div aria-hidden="true" class="rim rimBottom"></div>
+<script src="game.js?v=52"></script>
 </body></html>
