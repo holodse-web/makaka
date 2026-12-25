@@ -1,0 +1,4 @@
+Original non-musical plush, paw, coo, breathing, water and bubble effects generated with Sound.
+Edited and layered for the game, with mono downmix, envelope smoothing, equalisation, short-term level matching and a crossfaded shower loop.
+Petting, brushing, cushion, mouth, bubble and reward cues also use edited variations of the existing game recordings and effects.
+See ../credits.txt, ../variations.txt, ../water-ball-coins.txt and ../effects54.txt for their provenance.

@@ -13,7 +13,7 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ru_RU">
 <meta property="og:title" content="Макака · Плюшевый друг">
-<meta property="og:description" content="Загляни в домик, обними Макаку и сыграй в восемь мини-игр.">
+<meta property="og:description" content="Загляни в домик, обними Макаку и сыграй в шесть мини-игр.">
 <meta property="og:url" content="https://holodse-web.github.io/makaka/">
 <meta property="og:image" content="https://holodse-web.github.io/makaka/share.png">
 <meta property="og:image:width" content="1200">
@@ -23,7 +23,7 @@
 <link rel="icon" type="image/png" href="./pet-192.png">
 <link rel="manifest" href="./manifest.webmanifest">
 <title>Макака · Плюшевый орангутан</title>
-<link rel="stylesheet" href="style.css?v=52">
+<link rel="stylesheet" href="style.css?v=56">
 </head>
 <body>
 <svg aria-hidden="true" width="0" height="0" style="position:absolute"><defs>
@@ -39,7 +39,7 @@
 <canvas id="pet" aria-label="Игрушка. Тяни за руку или ногу, поднимай за живот. Проведи по фону, чтобы повернуть."></canvas>
 <div id="load" role="status">Распушаю шёрстку…</div>
 <header>
-<button id="friend" class="cream score" aria-label="Сердечки"><i class="toy heart"></i><b id="points" aria-live="polite">0</b><em id="lvl"></em></button><button class="cream score" id="shop" aria-label="Магазин"><i class="coin"></i><b id="cash">40</b><span>+</span></button>
+<button id="friend" class="cream score" aria-label="Сердечки"><i class="toy heart"></i><b id="points" aria-live="polite">0</b><em id="lvl"></em></button><button class="cream score" id="shop" aria-label="Магазин"><i class="coin"></i><b id="cash">40</b></button>
 <div class="tools">
 <button type="button" id="photo" class="cream circle" aria-label="Сделать фото" title="Сделать фото"><svg><use href="#camera"/></svg></button>
 <button type="button" id="config" class="cream circle" aria-label="Настройки" title="Настройки"><svg><use href="#gear"/></svg></button>
@@ -79,15 +79,9 @@
 <button id="room" class="roomOption" type="button">Фон <span>Домик</span><svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg></button>
 <label for="spring">Упругость <span id="springVal">Средняя</span></label>
 <input type="range" min="0" max="100" step="1" id="spring">
-<label class="toggle">Реакция на наклон<input id="tilt" type="checkbox" role="switch"></label>
-<small id="sensor"></small>
 <label for="volume">Громкость</label><input id="volume" type="range" min="0" max="100" step="5">
 <label class="toggle">Звуки<input id="sound" type="checkbox" role="switch"></label>
-<details id="copies"><summary>Сохранение игры</summary>
-<p id="saveNote" role="status">Прогресс сохраняется автоматически на этом устройстве. Для переноса скачай копию.</p>
-<div class="fileActions"><button type="button" id="backup">Скачать копию</button><button type="button" id="bring">Восстановить</button></div>
-<input type="file" id="bringFile" accept="application/json,.json" hidden>
-</details>
+<small id="saveNote" role="status"></small>
 <button class="ok" type="submit">Готово</button>
 </form>
 <div id="menu" hidden><h2></h2><div id="items"></div></div><div id="picture" hidden>
@@ -99,5 +93,5 @@
 </main>
 <div aria-hidden="true" class="rim rimTop"></div>
 <div aria-hidden="true" class="rim rimBottom"></div>
-<script src="game.js?v=52"></script>
+<script src="game.js?v=56"></script>
 </body></html>

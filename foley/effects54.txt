@@ -1,0 +1,6 @@
+Original, non-musical effects created with Sound for this game.
+snore0–1  Soft toy snoring
+paci0–3   Pacifier sounds
+blip0–2   Bubble pops for buttons, play and rewards
+
+Edited into individual clips, faded and levelled. Mono PCM WAV, 24 kHz.
