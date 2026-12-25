@@ -1,0 +1,6 @@
+CC0 | Excerpts of Freesound recordings
+coin   https://freesound.org/people/Rocotilos/sounds/343462/
+bounce   https://freesound.org/people/conradts/sounds/190560/
+splash0   https://freesound.org/people/ssierra1202/sounds/391948/
+splash1   https://freesound.org/people/ssierra1202/sounds/391966/
+splash2   https://freesound.org/people/asherkaye2/sounds/538143/

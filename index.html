@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=resizes-content">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#6dd7ee">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#24594b">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="description" content="Погладь пушистого орангутана, угости его бананом и научи кувыркаться.">
+<meta name="apple-mobile-web-app-title" content="Макака">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="robots" content="noindex,nofollow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:title" content="Макака · Плюшевый друг">
+<meta property="og:description" content="Загляни в домик, обними Макаку и сыграй в восемь мини-игр.">
+<meta property="og:url" content="https://holodse-web.github.io/makaka/">
+<meta property="og:image" content="https://holodse-web.github.io/makaka/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="apple-touch-icon" href="./pet-180.png">
+<link rel="icon" type="image/png" href="./pet-192.png">
+<link rel="manifest" href="./manifest.webmanifest">
+<title>Макака · Плюшевый орангутан</title>
+<link rel="stylesheet" href="style.css?v=51">
+</head>
+<body>
+<svg aria-hidden="true" width="0" height="0" style="position:absolute"><defs>
+<symbol id="gear" viewBox="0 0 24 24"><path d="M10 3a1.6 1.6 0 0 1 1.6-1.3h.9A1.6 1.6 0 0 1 14 3l.35 1.42 2.1 1.24 1.44-.46a1.6 1.6 0 0 1 1.84.67l1.22 2.08a1.6 1.6 0 0 1-.34 1.99l-1.09 1v2.12l1.09 1a1.6 1.6 0 0 1 .34 1.99l-1.22 2.08a1.6 1.6 0 0 1-1.84.67l-1.44-.46-2.1 1.24L14 21a1.6 1.6 0 0 1-1.5 1.3h-1A1.6 1.6 0 0 1 10 21l-.35-1.42-2.1-1.24-1.44.46a1.6 1.6 0 0 1-1.84-.67l-1.22-2.08a1.6 1.6 0 0 1 .34-1.99l1.09-1v-2.12l-1.09-1a1.6 1.6 0 0 1-.34-1.99l1.22-2.08a1.6 1.6 0 0 1 1.84-.67l1.44.46 2.1-1.24Z"/><circle cx="12" cy="12" r="3.6"/></symbol>
+<symbol id="camera" viewBox="0 0 24 24"><path d="M4.9 6.5h1.6c1.8 0 1.2-3 3.6-3h3.8c2.4 0 1.8 3 3.6 3h1.6a3.2 3.2 0 0 1 3.2 3.2v7.5a3.2 3.2 0 0 1-3.2 3.2H4.9a3.2 3.2 0 0 1-3.2-3.2V9.7a3.2 3.2 0 0 1 3.2-3.2Z"/><circle cx="12" cy="13" r="4"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="M6 6l12 12M6 18 18 6"/></symbol>
+<symbol id="hand" viewBox="0 0 24 24"><path d="M7.5 12.5V4a1.55 1.55 0 0 1 3.1 0v6.5-2a1.6 1.6 0 0 1 3.2 0V11 9.7a1.6 1.6 0 0 1 3.2 0v1.8a1.6 1.6 0 0 1 3.2 0v3.7a7 7 0 0 1-7 7h-.5c-3.7 0-5.1-2-6.8-4.7L3 13.8c-1.5-2.2.8-4 2.4-2.4l2.1 2.1Z"/></symbol>
+</defs></svg>
+<main id="app" class="pending" aria-label="Игра с орангутаном">
+<img id="forest" src="loft.png" alt="" draggable="false">
+<div id="plants"></div><div id="twilight"></div>
+<div id="motes" aria-hidden="true"></div>
+<canvas id="pet" aria-label="Игрушка. Тяни за руку или ногу, поднимай за живот. Проведи по фону, чтобы повернуть."></canvas>
+<div id="load" role="status">Распушаю шёрстку…</div>
+<header>
+<button id="friend" class="cream score" aria-label="Сердечки"><i class="toy heart"></i><b id="points" aria-live="polite">0</b><em id="lvl"></em></button><button class="cream score" id="shop" aria-label="Магазин"><i class="coin"></i><b id="cash">40</b><span>+</span></button>
+<div class="tools">
+<button type="button" id="photo" class="cream circle" aria-label="Сделать фото" title="Сделать фото"><svg><use href="#camera"/></svg></button>
+<button type="button" id="config" class="cream circle" aria-label="Настройки" title="Настройки"><svg><use href="#gear"/></svg></button>
+</div>
+</header>
+<button id="rename" aria-label="Изменить имя"><span id="title">Макака</span><svg class="sprout" viewBox="0 0 46 34" aria-hidden="true">
+<path d="M12 30C-3 23 2 7 2 7c11 0 17 7 16 15C19 6 32 2 43 3c-2 17-13 25-25 25L15 32Z" fill="#fff9e5" stroke="#fff9e5" stroke-width="5"/>
+<path d="M13 30C-3 23 2 7 2 7c12 0 18 11 13 22" fill="#62aa2c"/><path d="M15 30C16 11 27 2 43 3c-3 19-12 24-25 25L16 31Z" fill="#8acb34"/><path d="M14 31Q18 19 33 11Q21 23 18 30Z" fill="#48982e"/></svg><svg class="deco" viewBox="0 0 36 36" aria-hidden="true"><g id="snowIcon" stroke="#fff" stroke-width="6"><path id="ice" d="M18 2v32M4.14 10l27.72 16m0-16L4.14 26M13 5l5 4 5-4M13 31l5-4 5 4M5 16l6-2-1-6m21 12-6 2 1 6M5 20l6 2-1 6m21-12-6-2 1-6"/><use href="#ice" stroke="#50b8e0" stroke-width="2.8"/></g><g id="blossom" fill="#ff90b4" stroke="#fff6ec" stroke-width="2">
+<path d="M13 12C5-1 29-3 23 12C36 3 40 25 26 22C39 34 15 41 18 26C14 42-5 28 10 21C-5 23 2 2 13 12Z"/><circle cx="18" cy="18" r="4.4" fill="#ffca56"/></g></svg></button>
+<div id="effects" aria-hidden="true"></div>
+<div role="status" id="hint"><svg><use href="#hand"/></svg><span>Потяни за лапку</span></div>
+<button id="talk" hidden aria-live="polite"></button>
+<div id="dream" hidden></div>
+<div id="quick">
+<button id="hug" class="circle cream" aria-label="Обнять" title="Обнять"><i class="toy heart"></i></button>
+<button id="style" class="circle cream" aria-label="Гардероб" title="Гардероб"><i class="ico" style="background-position:33.333% 0"></i></button>
+<button id="flip" class="circle cream" aria-label="Кувырок" title="Кувырок"><i class="toy turn"></i></button>
+<button id="mic" class="circle cream" aria-label="Поговорить" title="Поговорить"><svg viewBox="0 0 24 24"><rect x="8.7" y="2" width="6.6" height="13" rx="3.3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v4M9 22h6"/></svg></button>
+</div>
+<nav aria-label="Действия">
+<button class="choice" id="home"><div class="vial"><i class="ico" style="background-position:100% 0"></i><em></em></div><span>Дом</span></button>
+<button class="choice" id="feed"><div class="vial"><i class="toy banana"></i><em></em></div><span>Еда</span></button>
+<button class="choice" id="care"><div class="vial"><i class="ico"></i><em></em></div><span>Уход</span></button>
+<button class="choice" id="sleep"><div class="vial"><i class="toy moon"></i><em></em></div><span>Сон</span></button>
+<button class="choice" id="games"><div class="vial"><i class="ico" style="background-position:66.666% 0"></i><em></em></div><span>Игры</span></button>
+</nav>
+<div id="stage" hidden></div>
+<div id="scrim" hidden>
+<section id="sheet" role="dialog" aria-modal="true" aria-labelledby="heading">
+<div class="grip"></div>
+<button id="dismiss" class="circle" aria-label="Закрыть"><svg><use href="#close"/></svg></button>
+<form id="settings" hidden>
+<h2 id="heading">Настройки</h2>
+<label for="nickname">Имя</label>
+<input id="nickname" type="text" maxlength="14" placeholder="Макака" autocomplete="off" enterkeyhint="done" spellcheck="false">
+<div class="label">Цвет шёрстки</div><div id="palette" role="group" aria-label="Цвет шёрстки"></div>
+<button id="room" class="roomOption" type="button">Фон <span>Домик</span><svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg></button>
+<label for="spring">Упругость <span id="springVal">Средняя</span></label>
+<input type="range" min="0" max="100" step="1" id="spring">
+<label class="toggle">Реакция на наклон<input id="tilt" type="checkbox" role="switch"></label>
+<small id="sensor"></small>
+<label for="volume">Громкость</label><input id="volume" type="range" min="0" max="100" step="5">
+<label class="toggle">Звуки<input id="sound" type="checkbox" role="switch"></label>
+<details id="copies"><summary>Сохранение игры</summary>
+<p id="saveNote" role="status">Прогресс сохраняется автоматически на этом устройстве. Для переноса скачай копию.</p>
+<div class="fileActions"><button type="button" id="backup">Скачать копию</button><button type="button" id="bring">Восстановить</button></div>
+<input type="file" id="bringFile" accept="application/json,.json" hidden>
+</details>
+<button class="ok" type="submit">Готово</button>
+</form>
+<div id="menu" hidden><h2></h2><div id="items"></div></div><div id="picture" hidden>
+<h2>На память</h2>
+<img id="preview" alt="Фото орангутана">
+<a class="ok" id="save" download="Momo.png">Сохранить фото</a>
+</div>
+</section></div>
+</main>
+<script src="game.js?v=51"></script>
+</body></html>
